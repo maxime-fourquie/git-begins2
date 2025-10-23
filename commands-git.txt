@@ -1,0 +1,5 @@
+git clone [URL]
+
+git add
+git commit
+git push
